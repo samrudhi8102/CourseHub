@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CourseHub | Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="navigate('home')">Course<span>Hub</span></div>
+        <div class="nav-links">
+            <a href="#" data-tab="home" class="active">Home</a>
+            <a href="#" data-tab="courses">All Courses</a>
+            <a href="#" data-tab="dashboard">Dashboard</a>
+        </div>
+        </nav>
+
+    <main id="content"></main>
+
+    <div id="toast">Successfully Enrolled!</div>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
